@@ -1,0 +1,54 @@
+# Ignorar diretórios e arquivos comuns em projetos Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignorar ambientes virtuais
+venv/
+ENV/
+*.env
+*.venv
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos de configuração do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de IDEs
+.vscode/
+.idea/
+*.swp
+
+# Ignorar arquivos de saída
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignorar arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.save
+
+# Ignorar arquivos de pacotes
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ignorar arquivos de cache
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Ignorar arquivos de teste
+.coverage
+.tox/
+.nox/
